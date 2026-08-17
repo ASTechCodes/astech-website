@@ -1,8 +1,1 @@
-# app-ads.txt for ASTech
-# ----------------------------------------------------------------------
-# Replace pub-XXXXXXXXXXXXXXXX below with YOUR Google AdMob Publisher ID.
-# Find it in AdMob: Settings > Account information > Publisher ID
-# (format: pub-0000000000000000). Keep the line format exactly as shown.
-# Docs: https://support.google.com/admob/answer/9363762
-# ----------------------------------------------------------------------
 google.com, pub-6117975943063428, DIRECT, f08c47fec0942fa0
