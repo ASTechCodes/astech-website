@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- ============================================================
+       META & SEO
+       Replace https://astech.dev with your live URL (see README).
+  ============================================================ -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0F172A" />
+
+  <title>ASTech — Mobile App Development Studio | Android · iOS · Flutter</title>
+  <meta name="description" content="ASTech is an independent mobile app development studio building fast, private, beautifully engineered apps for Android, iOS and Flutter — makers of Track Treat." />
+  <meta name="keywords" content="ASTech, mobile app development, Android developer, iOS developer, Flutter, app studio, Track Treat, GlowCell, nutrition tracking app, AI meal planner, app development India" />
+  <meta name="author" content="ASTech" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://astech.dev/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="ASTech" />
+  <meta property="og:title" content="ASTech — Building Mobile Apps That Make Life Better." />
+  <meta property="og:description" content="An independent studio crafting fast, private, beautifully engineered apps for Android, iOS and Flutter." />
+  <meta property="og:url" content="https://astech.dev/" />
+  <meta property="og:image" content="https://astech.dev/assets/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="ASTech — Building mobile apps that make life better." />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="ASTech — Building Mobile Apps That Make Life Better." />
+  <meta name="twitter:description" content="An independent studio crafting fast, private, beautifully engineered apps for Android, iOS and Flutter." />
+  <meta name="twitter:image" content="https://astech.dev/assets/og-image.png" />
+  <meta name="twitter:image:alt" content="ASTech app interface preview" />
+
+  <!-- Icons -->
+  <link rel="icon" href="favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+
+  <!-- Fonts: preconnect + display=swap keeps text paintable during load -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preload" as="style"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" />
+  <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" />
+
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- ============================================================
+       STRUCTURED DATA (JSON-LD)
+  ============================================================ -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://astech.dev/#organization",
+        "name": "ASTech",
+        "url": "https://astech.dev/",
+        "logo": "https://astech.dev/assets/apple-touch-icon.png",
+        "email": "astech.dev@gmail.com",
+        "description": "Independent mobile app development studio building apps for Android, iOS and Flutter.",
+        "sameAs": ["https://github.com/astech-dev"]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://astech.dev/#website",
+        "url": "https://astech.dev/",
+        "name": "ASTech",
+        "publisher": { "@id": "https://astech.dev/#organization" }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "Track Treat",
+        "operatingSystem": "Android",
+        "applicationCategory": "HealthApplication",
+        "description": "AI meal planner and nutrition tracker that helps you build a healthy lifestyle with daily progress tracking.",
+        "url": "https://play.google.com/store/apps/details?id=com.tracktreat",
+        "publisher": { "@id": "https://astech.dev/#organization" },
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "GlowCell",
+        "operatingSystem": "Android",
+        "applicationCategory": "MobileApplication",
+        "url": "https://play.google.com/store/apps/details?id=com.astech.glowcell",
+        "publisher": { "@id": "https://astech.dev/#organization" },
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "What platforms does ASTech build for?", "acceptedAnswer": { "@type": "Answer", "text": "ASTech builds native Android and iOS apps, plus cross-platform apps with Flutter when a single codebase serves the product best." } },
+          { "@type": "Question", "name": "Is Track Treat free to download?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Track Treat is free to download on Google Play, with optional premium features." } },
+          { "@type": "Question", "name": "How does ASTech handle my data and privacy?", "acceptedAnswer": { "@type": "Answer", "text": "We follow a privacy-first approach. We collect only what an app needs to function, never sell personal data, and use Firebase Analytics and Crashlytics with data minimisation in mind." } },
+          { "@type": "Question", "name": "Does ASTech take on client projects?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. We take on a small number of product and client engagements each quarter. Reach us at astech.dev@gmail.com." } }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+
+<body>
+  <!-- Skip link for keyboard users -->
+  <a class="skip-link" href="#hero">Skip to content</a>
+
+  <!-- ============================================================
+       1. STICKY NAVBAR
+  ============================================================ -->
+  <header class="navbar" id="navbar">
+    <nav class="nav container" aria-label="Primary">
+      <a class="nav__brand" href="#hero" aria-label="ASTech home">
+        <img src="assets/logo.svg" alt="AS Tech" />
+        <h6 class="section__title" style="font-size: 26px; padding-top: 14px; font-family: 'Space Grotesk', 'Segoe UI', system-ui, sans-serif;">ASTech</h6>
+      </a>
+
+      <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav__menu" id="navMenu">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#apps">Apps</a></li>
+        <!-- <li><a href="#privacy">Privacy</a></li>
+        <li><a href="#terms">Terms</a></li> -->
+        <li><a href="#process">Process</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a class="btn btn--sm btn--primary nav__cta" href="#contact">Get in touch</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============================================================
+         2. HERO
+    ============================================================ -->
+    <section class="hero" id="hero">
+      <!-- Animated aurora background (decorative) -->
+      <div class="aurora" aria-hidden="true">
+        <span class="aurora__blob aurora__blob--1"></span>
+        <span class="aurora__blob aurora__blob--2"></span>
+        <span class="aurora__blob aurora__blob--3"></span>
+        <div class="grid-overlay"></div>
+      </div>
+
+      <div class="container hero__inner">
+        <div class="hero__copy reveal">
+          <span class="eyebrow"><span class="eyebrow__bracket">[</span> Mobile app studio <span class="eyebrow__bracket">]</span></span>
+          <h1 class="hero__title">
+            Building mobile apps that
+            <span class="gradient-text">make life better.</span>
+          </h1>
+          <p class="hero__lead">
+            ASTech is an independent studio crafting fast, private and beautifully
+            engineered apps for Android, iOS and Flutter — starting with
+            <strong>Track Treat</strong>, your AI-powered nutrition companion.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#apps">
+              Explore our apps
+              <img class="btn__icon" src="assets/icons/arrow-1.svg" alt="" width="18" height="18" />
+            </a>
+            <a class="btn btn--ghost" href="#contact">Work with us</a>
+          </div>
+
+          <!-- <ul class="hero__badges" aria-label="Highlights">
+            <li><img src="assets/icons/shield.svg" alt="" width="18" height="18" /> Privacy-first</li>
+            <li><img src="assets/icons/bolt.svg" alt="" width="18" height="18" /> Blazing fast</li>
+            <li><img src="assets/icons/check.svg" alt="" width="18" height="18" /> Play &amp; AdMob ready</li>
+          </ul> -->
+        </div>
+
+        <div class="hero__art reveal" data-reveal-delay="120">
+          <img src="assets/track-treat-hero.svg" alt="Preview of the Track Treat mobile app showing a daily nutrition dashboard with floating feature cards" width="640" height="560" loading="eager" fetchpriority="high" />
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         3. STATISTICS (animated counters)
+    ============================================================ -->
+    <!-- <section class="stats" aria-label="ASTech by the numbers">
+      <div class="container stats__grid">
+        <div class="stat reveal glass">
+          <span class="stat__num" data-count="8" data-suffix="+">0</span>
+          <span class="stat__label">Apps developed</span>
+        </div>
+        <div class="stat reveal glass" data-reveal-delay="80">
+          <span class="stat__num" data-count="120" data-suffix="K+">0</span>
+          <span class="stat__label">Active users</span>
+        </div>
+        <div class="stat reveal glass" data-reveal-delay="160">
+          <span class="stat__num" data-count="450" data-suffix="K+">0</span>
+          <span class="stat__label">Total downloads</span>
+        </div>
+        <div class="stat reveal glass" data-reveal-delay="240">
+          <span class="stat__num" data-count="30" data-suffix="+">0</span>
+          <span class="stat__label">Countries reached</span>
+        </div>
+      </div>
+    </section> -->
+
+    <!-- ============================================================
+         4. ABOUT ASTech
+    ============================================================ -->
+    <section class="section about" id="about">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="eyebrow"><span class="eyebrow__bracket">[</span> About <span class="eyebrow__bracket">]</span></span>
+          <h2 class="section__title">A small studio with a <span class="gradient-text">large obsession</span> for craft.</h2>
+          <p class="section__intro">
+            ASTech designs and ships mobile products end to end — from the first
+            wireframe to the store listing and every update after. We keep teams
+            small, decisions fast and quality uncompromising.
+          </p>
+        </header>
+
+        <!-- Mission / Vision / Values -->
+        <div class="mvv reveal">
+          <article class="mvv__card glass">
+            <img src="assets/icons/compass.svg" alt="" width="26" height="26" class="mvv__icon" />
+            <h3>Mission</h3>
+            <p>Turn everyday problems into apps people genuinely enjoy using — simple on the surface, serious under the hood.</p>
+          </article>
+          <article class="mvv__card glass">
+            <img src="assets/icons/eye.svg" alt="" width="26" height="26" class="mvv__icon" />
+            <h3>Vision</h3>
+            <p>A world where great software isn't reserved for big teams — where a focused studio can ship products that feel world-class.</p>
+          </article>
+          <article class="mvv__card glass">
+            <img src="assets/icons/heart.svg" alt="" width="26" height="26" class="mvv__icon" />
+            <h3>Core values</h3>
+            <p>Privacy by default, performance as a feature, honest design, and shipping things we'd be proud to use ourselves.</p>
+          </article>
+        </div>
+
+        <!-- Capability cards -->
+        <h3 class="subsection__title reveal">What we do</h3>
+        <div class="cards reveal">
+          <article class="card glass card--hover">
+            <span class="card__icon icon-chip"><img src="assets/icons/android.svg" alt="" width="28" height="28" /></span>
+            <h4>Android development</h4>
+            <p>Native Kotlin apps built for the full range of devices, tuned for battery, memory and Material You.</p>
+          </article>
+          <article class="card glass card--hover">
+            <span class="card__icon icon-chip"><img src="assets/icons/apple.svg" alt="" width="30" height="30" /></span>
+            <h4>iOS development</h4>
+            <p>Swift apps that feel right at home on iPhone and iPad, following Apple's Human Interface Guidelines.</p>
+          </article>
+          <article class="card glass card--hover">
+            <span class="card__icon icon-chip"><img src="assets/icons/flutter.svg" alt="" width="20" height="20" /></span>
+            <h4>Flutter</h4>
+            <p>One expressive codebase, two polished platforms — ideal when speed to market matters most.</p>
+          </article>
+          <article class="card glass card--hover">
+            <span class="card__icon icon-chip"><img src="assets/icons/bolt.svg" alt="" width="26" height="26" /></span>
+            <h4>Performance</h4>
+            <p>Cold-start budgets, 60/120fps scrolling and lean binaries — speed treated as a first-class feature.</p>
+          </article>
+          <article class="card glass card--hover">
+            <span class="card__icon icon-chip"><img src="assets/icons/shield.svg" alt="" width="28" height="28" /></span>
+            <h4>Privacy</h4>
+            <p>Data minimisation, transparent permissions and Play Data Safety compliance built in from day one.</p>
+          </article>
+          <article class="card glass card--hover">
+            <span class="card__icon icon-chip"><img src="assets/icons/sparkles.svg" alt="" width="28" height="28" /></span>
+            <h4>UI / UX</h4>
+            <p>Interfaces that are calm, legible and accessible — motion with purpose, never decoration.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         5. OUR APPS
+    ============================================================ -->
+    <section class="section apps" id="apps">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="eyebrow"><span class="eyebrow__bracket">[</span> Our apps <span class="eyebrow__bracket">]</span></span>
+          <h2 class="section__title">Products we've <span class="gradient-text">built &amp; shipped</span>.</h2>
+          <p class="section__intro">Every ASTech app starts with a real habit worth improving. Here's what's live today — and what's next.</p>
+        </header>
+
+        <!-- ==========================================================
+             App 1: Track Treat  (LIVE)
+             Play listing: https://play.google.com/store/apps/details?id=com.tracktreat
+        =========================================================== -->
+        <article class="appcard glass reveal" id="track-treat">
+          <div class="appcard__media">
+            <img src="assets/track-treat-logo.png" alt="Track Treat app screen showing daily calories, a progress ring, macronutrient breakdown and an AI meal planner" width="360" height="740" loading="lazy" />
+          </div>
+          <div class="appcard__body">
+            <span class="pill pill--live">Live on Google Play</span>
+            <h3 class="appcard__title">Track Treat</h3>
+            <p class="appcard__desc">
+              Your all-in-one health &amp; nutrition companion. Track Treat makes eating
+              smarter feel effortless — AI-built meal plans tailored to your goals, an
+              AI nutrition coach for instant answers, and a clean daily tracker you'll
+              actually want to keep.
+            </p>
+            <ul class="feature-list">
+              <li><img src="assets/icons/check.svg" alt="" width="18" height="18" /> AI-generated meal plans for your diet &amp; goals</li>
+              <li><img src="assets/icons/check.svg" alt="" width="18" height="18" /> AI nutrition coach for instant, expert-backed tips</li>
+              <li><img src="assets/icons/check.svg" alt="" width="18" height="18" /> Daily tracker for calories, water, steps &amp; mood</li>
+              <li><img src="assets/icons/check.svg" alt="" width="18" height="18" /> Personalised goals dashboard (protein, carbs, fats)</li>
+            </ul>
+            <div class="appcard__actions">
+              <a class="btn btn--play" href="https://play.google.com/store/apps/details?id=com.tracktreat" target="_blank" rel="noopener">
+                <img src="assets/icons/play.svg" alt="" width="20" height="20" />
+                <span><small>Get it on</small>Google Play</span>
+              </a>
+              <!-- <a class="btn btn--ghost" href="#privacy">Privacy details</a> -->
+               <a class="btn btn--ghost" href="https://sites.google.com/view/track-treat/privacy-policy">Privacy details</a>
+            </div>
+            <div class="store-meta">
+              <span><span class="dot"></span> <strong>Health &amp; Fitness</strong></span>
+              <span><span class="dot"></span> <strong>No data collected</strong></span>
+              <span><span class="dot"></span> <strong>Rated for 3+</strong></span>
+              <!-- <span><img src="assets/icons/shield.svg" alt="" width="15" height="15" /> No data collected</span>
+              <span><img src="assets/icons/check.svg" alt="" width="15" height="15" /> Rated for 3+</span> -->
+            </div>
+          </div>
+
+          <!-- Real screenshots pulled from the live Google Play listing.
+               Served from Google's permanent CDN (play-lh.googleusercontent.com).
+               To self-host instead: download each and drop into assets/shots/tracktreat/. -->
+          <!-- <div class="shots">
+            <p class="shots__label">Screenshots from Google Play</p>
+            <div class="shots__strip">
+              <img src="https://play-lh.googleusercontent.com/1Tuv4mY717D3TgS2T6iVnI-Vqa4AMBSq2RMdHXia6butWA4DnNlZR9IAxmg52gZnTzbEVj7b8wSMj3OGH6UK4A=h680" alt="Track Treat screenshot 1" loading="lazy" />
+              <img src="https://play-lh.googleusercontent.com/0Ihte0gacotO9Ol4FnM-FJXDPA6L_V-f_9xCTnb7crmTpDeCMxpp8O6Flna2s4B497FBusWi36F_7bpmTpXQvQ=h680" alt="Track Treat screenshot 2" loading="lazy" />
+              <img src="https://play-lh.googleusercontent.com/LMpupZ5-CIIBlL0LF-CtX8UV1KaMkKz4SkvnelYQuuPs39cApD6dBmY0VRmKgenSXZlaEfS7j-M4bTXi3zZFI4U=h680" alt="Track Treat screenshot 3" loading="lazy" />
+              <img src="https://play-lh.googleusercontent.com/tssraBIB1pHOvsB9pokzbuNASD5_9JQQgxCKtKDqJkZdBm7l48UeLnwbMsJhrr4iJtYUA1L0-2Kg7YexnEV9hu4=h680" alt="Track Treat screenshot 4" loading="lazy" />
+              <img src="https://play-lh.googleusercontent.com/Q_q9Xh3e0xHQJL8d_Y27SLwwtbRN0e1a33DJZH16lw_FIvWaVQeZkFvI_ahpXzSdHT1qeBzPPI_89dIFwxhhSA=h680" alt="Track Treat screenshot 5" loading="lazy" />
+              <img src="https://play-lh.googleusercontent.com/GCE0NuBYH0Zz7c9gjCm-K0GYWxZeAnWKrl0JZmicF5o5aVg8avg1Ba5T6wRZpGP70bkBHstgaFGInhlWaBBJKw=h680" alt="Track Treat screenshot 6" loading="lazy" />
+            </div>
+          </div> -->
+        </article>
+
+        <!-- ==========================================================
+             App 2: GlowCell  (LIVE)
+             Play listing: https://play.google.com/store/apps/details?id=com.astech.glowcell
+             TODO(you): replace the description below with GlowCell's real
+             copy, add a feature-list, and drop screenshots into
+             assets/shots/glowcell/ (then mirror the .shots block above).
+        =========================================================== -->
+        <article class="appcard glass reveal" id="glowcell">
+          <div class="appcard__media">
+            <img src="assets/glowcell-logo.png" alt="Track Treat app screen showing daily calories, a progress ring, macronutrient breakdown and an AI meal planner" width="360" height="740" loading="lazy" />
+          </div>
+          <div class="appcard__body">
+            <span class="pill pill--live">Live on Google Play</span>
+            <h3 class="appcard__title">GlowCell</h3>
+            <p class="appcard__desc">
+              Glowcell is a fast, addictive memory game that puts your brain to the
+              test. Watch the grid light up, remember the pattern, and tap the right
+              cells before time runs out. Simple to learn, surprisingly hard to master.
+            </p>
+            <ul class="feature-list">
+              <li><img src="assets/icons/check.svg" alt="" width="18" height="18" /> Gameplay that grows with you</li>
+              <li><img src="assets/icons/check.svg" alt="" width="18" height="18" /> Streak bonus system</li>
+              <li><img src="assets/icons/check.svg" alt="" width="18" height="18" /> Relife rounds</li>
+              <li><img src="assets/icons/check.svg" alt="" width="18" height="18" /> Completely free to play</li>
+            </ul>
+            <div class="appcard__actions">
+              <a class="btn btn--play" href="https://play.google.com/store/apps/details?id=com.astech.glowcell" target="_blank" rel="noopener">
+                <img src="assets/icons/play.svg" alt="" width="20" height="20" />
+                <span><small>Get it on</small>Google Play</span>
+              </a>
+              <!-- <a class="btn btn--ghost" href="#privacy">Privacy details</a> -->
+              <a class="btn btn--ghost" href="https://sites.google.com/view/glowcell/privacy-policy">Privacy details</a>
+            </div>
+            <div class="store-meta">
+              <span><span class="dot"></span> <strong>Puzzle</strong></span>
+              <span><span class="dot"></span> <strong>No data collected</strong></span>
+              <span><span class="dot"></span> <strong>Rated for 3+</strong></span>
+              <!-- <span><img src="assets/icons/shield.svg" alt="" width="15" height="15" /> No data collected</span>
+              <span><img src="assets/icons/check.svg" alt="" width="15" height="15" /> Rated for 3+</span> -->
+            </div>
+          </div>
+
+          <!-- Real screenshots pulled from the live Google Play listing.
+               Served from Google's permanent CDN (play-lh.googleusercontent.com).
+               To self-host instead: download each and drop into assets/shots/tracktreat/. -->
+          <!-- <div class="shots">
+            <p class="shots__label">Screenshots from Google Play</p>
+            <div class="shots__strip">
+              <img src="https://play-lh.googleusercontent.com/1Tuv4mY717D3TgS2T6iVnI-Vqa4AMBSq2RMdHXia6butWA4DnNlZR9IAxmg52gZnTzbEVj7b8wSMj3OGH6UK4A=h680" alt="Track Treat screenshot 1" loading="lazy" />
+              <img src="https://play-lh.googleusercontent.com/0Ihte0gacotO9Ol4FnM-FJXDPA6L_V-f_9xCTnb7crmTpDeCMxpp8O6Flna2s4B497FBusWi36F_7bpmTpXQvQ=h680" alt="Track Treat screenshot 2" loading="lazy" />
+              <img src="https://play-lh.googleusercontent.com/LMpupZ5-CIIBlL0LF-CtX8UV1KaMkKz4SkvnelYQuuPs39cApD6dBmY0VRmKgenSXZlaEfS7j-M4bTXi3zZFI4U=h680" alt="Track Treat screenshot 3" loading="lazy" />
+              <img src="https://play-lh.googleusercontent.com/tssraBIB1pHOvsB9pokzbuNASD5_9JQQgxCKtKDqJkZdBm7l48UeLnwbMsJhrr4iJtYUA1L0-2Kg7YexnEV9hu4=h680" alt="Track Treat screenshot 4" loading="lazy" />
+              <img src="https://play-lh.googleusercontent.com/Q_q9Xh3e0xHQJL8d_Y27SLwwtbRN0e1a33DJZH16lw_FIvWaVQeZkFvI_ahpXzSdHT1qeBzPPI_89dIFwxhhSA=h680" alt="Track Treat screenshot 5" loading="lazy" />
+              <img src="https://play-lh.googleusercontent.com/GCE0NuBYH0Zz7c9gjCm-K0GYWxZeAnWKrl0JZmicF5o5aVg8avg1Ba5T6wRZpGP70bkBHstgaFGInhlWaBBJKw=h680" alt="Track Treat screenshot 6" loading="lazy" />
+            </div>
+          </div> -->
+        </article>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         6. DEVELOPMENT PROCESS (timeline)
+    ============================================================ -->
+    <section class="section process" id="process">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="eyebrow"><span class="eyebrow__bracket">[</span> Process <span class="eyebrow__bracket">]</span></span>
+          <h2 class="section__title">From idea to the store, <span class="gradient-text">one clear path</span>.</h2>
+          <p class="section__intro">A repeatable process that keeps quality high and surprises low.</p>
+        </header>
+
+        <ol class="timeline">
+          <li class="timeline__item reveal">
+            <span class="timeline__step">01</span>
+            <div class="timeline__content glass">
+              <h3>Planning</h3>
+              <p>We define the problem, the audience and the single job the app must do brilliantly — then scope ruthlessly.</p>
+            </div>
+          </li>
+          <li class="timeline__item reveal">
+            <span class="timeline__step">02</span>
+            <div class="timeline__content glass">
+              <h3>Design</h3>
+              <p>Wireframes to a polished UI kit — accessible, on-brand and prototyped so decisions are made before code.</p>
+            </div>
+          </li>
+          <li class="timeline__item reveal">
+            <span class="timeline__step">03</span>
+            <div class="timeline__content glass">
+              <h3>Development</h3>
+              <p>Clean, testable code in Kotlin, Swift or Flutter, with performance budgets tracked from the first commit.</p>
+            </div>
+          </li>
+          <li class="timeline__item reveal">
+            <span class="timeline__step">04</span>
+            <div class="timeline__content glass">
+              <h3>Testing</h3>
+              <p>Automated and real-device testing across screen sizes, plus crash and analytics instrumentation.</p>
+            </div>
+          </li>
+          <li class="timeline__item reveal">
+            <span class="timeline__step">05</span>
+            <div class="timeline__content glass">
+              <h3>Deployment</h3>
+              <p>Store-ready listings, staged rollouts and Data Safety forms handled — a smooth, compliant launch.</p>
+            </div>
+          </li>
+          <li class="timeline__item reveal">
+            <span class="timeline__step">06</span>
+            <div class="timeline__content glass">
+              <h3>Support</h3>
+              <p>We monitor, listen and iterate — shipping updates that keep the app fast, secure and loved.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         7. PRIVACY POLICY
+    ============================================================ -->
+    <!-- <section class="section legal" id="privacy">
+      <div class="container legal__inner">
+        <header class="section__head reveal">
+          <span class="eyebrow"><span class="eyebrow__bracket">[</span> Privacy policy <span class="eyebrow__bracket">]</span></span>
+          <h2 class="section__title">Your data, <span class="gradient-text">respected by design</span>.</h2>
+          <p class="section__intro">Last updated: 19 July 2026. This policy applies to the ASTech website and all ASTech apps.</p>
+        </header>
+
+        <div class="legal__body glass reveal">
+          <h3>1. Overview</h3>
+          <p>ASTech ("we", "us") builds mobile applications. We are committed to protecting your privacy and handling your information transparently, in line with the EU General Data Protection Regulation (GDPR), Google Play's User Data policy and Google AdMob's requirements.</p>
+
+          <h3>2. Information we collect</h3>
+          <p>We practise data minimisation and collect only what an app needs to function:</p>
+          <ul>
+            <li><strong>Information you provide</strong> — such as content you enter into an app (for example, meals or goals in Track Treat) and messages you send to us by email.</li>
+            <li><strong>Automatically collected data</strong> — anonymised usage events, device model, OS version, app version and approximate region, used to keep the app stable and improve features.</li>
+          </ul>
+
+          <h3>3. Firebase Analytics</h3>
+          <p>Our apps may use <strong>Google Firebase Analytics</strong> to understand aggregate, anonymised usage (for example, which features are used most). This helps us prioritise improvements. Analytics data is not used to identify you personally and is processed under Google's terms.</p>
+
+          <h3>4. Crash reporting</h3>
+          <p>We use <strong>Firebase Crashlytics</strong> to capture crash reports so we can fix problems quickly. Crash reports may include device state and a diagnostic stack trace; they are not used to identify you.</p>
+
+          <h3>5. Advertising (Google AdMob)</h3>
+          <p>Some apps may display ads served by <strong>Google AdMob</strong>. AdMob may use device identifiers to deliver and measure ads. Where required, we request consent before personalised ads are shown, and you can opt out of ad personalisation in your device settings. See Google's advertising policies for details on how ad data is handled.</p>
+
+          <h3>6. Permissions we request</h3>
+          <p>Apps request only the permissions needed for the feature you're using. Typical examples include:</p>
+          <ul>
+            <li><strong>Notifications</strong> — to send reminders and progress updates you choose to enable.</li>
+            <li><strong>Camera / Photos</strong> — only if an app lets you attach or scan images, and only when you initiate it.</li>
+            <li><strong>Internet</strong> — to sync content and deliver features that require a connection.</li>
+          </ul>
+          <p>You can review and revoke permissions at any time in your device settings.</p>
+
+          <h3>7. Data safety &amp; security</h3>
+          <p>We use industry-standard safeguards to protect your information in transit and at rest. Our Google Play <strong>Data Safety</strong> section accurately reflects the data each app collects, why it's collected and whether it's shared. We do <strong>not</strong> sell your personal data.</p>
+
+          <h3>8. Data sharing</h3>
+          <p>We share data only with the service providers named above (Google Firebase and, where applicable, Google AdMob) strictly to operate the app, or where required by law. We do not share your data with unrelated third parties for their own marketing.</p>
+
+          <h3>9. Your rights</h3>
+          <p>Depending on your region, you may have the right to access, correct, export or delete your personal data. To exercise these rights, email us at <a href="mailto:astech.dev@gmail.com">astech.dev@gmail.com</a> and we'll respond within a reasonable time.</p>
+
+          <h3>10. Children's privacy</h3>
+          <p>Our apps are not directed at children under 13 (or the equivalent minimum age in your region), and we do not knowingly collect their personal data.</p>
+
+          <h3>11. Changes to this policy</h3>
+          <p>We may update this policy as our apps evolve. Material changes will be reflected here with a revised "last updated" date.</p>
+
+          <h3>12. Contact</h3>
+          <p>Questions about privacy? Email <a href="mailto:astech.dev@gmail.com">astech.dev@gmail.com</a>.</p>
+        </div>
+      </div>
+    </section> -->
+
+    <!-- ============================================================
+         8. TERMS & CONDITIONS
+    ============================================================ -->
+    <!-- <section class="section legal" id="terms">
+      <div class="container legal__inner">
+        <header class="section__head reveal">
+          <span class="eyebrow"><span class="eyebrow__bracket">[</span> Terms &amp; conditions <span class="eyebrow__bracket">]</span></span>
+          <h2 class="section__title">The <span class="gradient-text">fine print</span>, kept fair.</h2>
+          <p class="section__intro">Last updated: 19 July 2026. By using ASTech apps or this website, you agree to these terms.</p>
+        </header>
+
+        <div class="legal__body glass reveal">
+          <h3>1. Acceptance of terms</h3>
+          <p>By downloading, installing or using any ASTech app, or by using this website, you agree to be bound by these Terms &amp; Conditions and our Privacy Policy. If you do not agree, please do not use our apps or website.</p>
+
+          <h3>2. Licence</h3>
+          <p>ASTech grants you a personal, non-exclusive, non-transferable, revocable licence to use our apps for your own lawful, non-commercial use, subject to these terms and to Google Play's terms of service.</p>
+
+          <h3>3. Acceptable use</h3>
+          <p>You agree not to misuse our apps — including reverse engineering, redistributing, or using them to violate any law or the rights of others. We may suspend access for violations.</p>
+
+          <h3>4. Intellectual property</h3>
+          <p>All content, branding, designs and code in ASTech apps and on this website are owned by ASTech or its licensors and are protected by applicable IP laws. The ASTech name and logo may not be used without permission.</p>
+
+          <h3>5. Health &amp; informational disclaimer</h3>
+          <p>Apps such as Track Treat provide general wellness and nutrition information for convenience only and are <strong>not</strong> medical advice. Always consult a qualified professional before making health decisions.</p>
+
+          <h3>6. Third-party services</h3>
+          <p>Our apps rely on third-party services (including Google Play, Firebase and AdMob). Your use of those services is also governed by their respective terms, and we are not responsible for their content or availability.</p>
+
+          <h3>7. Warranty disclaimer</h3>
+          <p>Our apps and website are provided "as is" and "as available" without warranties of any kind, whether express or implied, to the fullest extent permitted by law.</p>
+
+          <h3>8. Limitation of liability</h3>
+          <p>To the maximum extent permitted by law, ASTech shall not be liable for any indirect, incidental or consequential damages arising from your use of our apps or website.</p>
+
+          <h3>9. Changes to the service</h3>
+          <p>We may modify, suspend or discontinue any app or feature at any time. We'll aim to give reasonable notice of significant changes.</p>
+
+          <h3>10. Governing law</h3>
+          <p>These terms are governed by the laws applicable in the jurisdiction in which ASTech operates, without regard to conflict-of-law principles.</p>
+
+          <h3>11. Contact</h3>
+          <p>Questions about these terms? Email <a href="mailto:astech.dev@gmail.com">astech.dev@gmail.com</a>.</p>
+        </div>
+      </div>
+    </section> -->
+
+    <!-- ============================================================
+         9. FAQ (accordion)
+    ============================================================ -->
+    <section class="section faq" id="faq">
+      <div class="container faq__inner">
+        <header class="section__head reveal">
+          <span class="eyebrow"><span class="eyebrow__bracket">[</span> FAQ <span class="eyebrow__bracket">]</span></span>
+          <h2 class="section__title">Questions, <span class="gradient-text">answered</span>.</h2>
+        </header>
+
+        <div class="accordion reveal">
+          <!-- Each item toggles via JS; button controls aria-expanded -->
+          <div class="accordion__item">
+            <button class="accordion__trigger" aria-expanded="false">
+              What platforms does ASTech build for?
+              <span class="accordion__plus" aria-hidden="true"></span>
+            </button>
+            <div class="accordion__panel"><p>Native Android (Kotlin) and iOS (Swift), plus cross-platform apps in Flutter when a single codebase best serves the product.</p></div>
+          </div>
+
+          <div class="accordion__item">
+            <button class="accordion__trigger" aria-expanded="false">
+              Is Track Treat free to download?
+              <span class="accordion__plus" aria-hidden="true"></span>
+            </button>
+            <div class="accordion__panel"><p>Yes — Track Treat is free on Google Play, with optional premium features for power users.</p></div>
+          </div>
+
+          <div class="accordion__item">
+            <button class="accordion__trigger" aria-expanded="false">
+              How does ASTech handle my data and privacy?
+              <span class="accordion__plus" aria-hidden="true"></span>
+            </button>
+            <div class="accordion__panel"><p>Privacy-first, always. We collect only what an app needs, never sell personal data, and use Firebase Analytics and Crashlytics with data minimisation in mind. Full details are in our Privacy Policy above.</p></div>
+          </div>
+
+          <div class="accordion__item">
+            <button class="accordion__trigger" aria-expanded="false">
+              Do your apps show ads?
+              <span class="accordion__plus" aria-hidden="true"></span>
+            </button>
+            <div class="accordion__panel"><p>Some apps may show non-intrusive ads via Google AdMob. Where required we ask for consent, and you can opt out of ad personalisation in your device settings.</p></div>
+          </div>
+
+          <div class="accordion__item">
+            <button class="accordion__trigger" aria-expanded="false">
+              Which devices and OS versions are supported?
+              <span class="accordion__plus" aria-hidden="true"></span>
+            </button>
+            <div class="accordion__panel"><p>We target modern Android and iOS versions and test across a range of phones and tablets to keep performance smooth on real devices.</p></div>
+          </div>
+
+          <div class="accordion__item">
+            <button class="accordion__trigger" aria-expanded="false">
+              How do I report a bug or request a feature?
+              <span class="accordion__plus" aria-hidden="true"></span>
+            </button>
+            <div class="accordion__panel"><p>Email <a href="mailto:astech.dev@gmail.com">astech.dev@gmail.com</a> with steps to reproduce (and your device model for bugs). We read every message.</p></div>
+          </div>
+
+          <div class="accordion__item">
+            <button class="accordion__trigger" aria-expanded="false">
+              How often are apps updated?
+              <span class="accordion__plus" aria-hidden="true"></span>
+            </button>
+            <div class="accordion__panel"><p>Regularly. We ship improvements, fixes and new features on a steady cadence based on real usage and feedback.</p></div>
+          </div>
+
+          <div class="accordion__item">
+            <button class="accordion__trigger" aria-expanded="false">
+              Can I delete my data?
+              <span class="accordion__plus" aria-hidden="true"></span>
+            </button>
+            <div class="accordion__panel"><p>Yes. Email us at <a href="mailto:astech.dev@gmail.com">astech.dev@gmail.com</a> to request access, export or deletion of your personal data.</p></div>
+          </div>
+
+          <div class="accordion__item">
+            <button class="accordion__trigger" aria-expanded="false">
+              Does ASTech take on client or freelance projects?
+              <span class="accordion__plus" aria-hidden="true"></span>
+            </button>
+            <div class="accordion__panel"><p>We take on a small number of engagements each quarter. Tell us about your idea at <a href="mailto:astech.dev@gmail.com">astech.dev@gmail.com</a>.</p></div>
+          </div>
+
+          <div class="accordion__item">
+            <button class="accordion__trigger" aria-expanded="false">
+              Where is ASTech based?
+              <span class="accordion__plus" aria-hidden="true"></span>
+            </button>
+            <div class="accordion__panel"><p>ASTech is an independent, remote-first studio serving users worldwide.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         11. CONTACT
+    ============================================================ -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="contact__card glass reveal">
+          <div class="contact__copy">
+            <span class="eyebrow"><span class="eyebrow__bracket">[</span> Contact <span class="eyebrow__bracket">]</span></span>
+            <h2 class="section__title">Let's build <span class="gradient-text">something great</span>.</h2>
+            <p class="section__intro">Have an app idea, a partnership, or feedback? <br>We'd love to hear from you.</p>
+            
+            <a class="btn btn--primary btn--sm section__intro" href="mailto:astech.dev@gmail.com">
+              Email ASTech
+              <img class="btn__icon" src="assets/icons/arrow-1.svg" alt="" width="18" height="18" />
+            </a>
+          </div>
+
+          <ul class="contact__list">
+            <li>
+              <span class="contact__ico icon-chip"><img src="assets/icons/sparkles.svg" alt="" width="26" height="26" /></span>
+              <div><span class="contact__label">Developer</span><span class="contact__value">ASTech</span></div>
+            </li>
+            <li>
+              <span class="contact__ico icon-chip"><img src="assets/icons/mail.svg" alt="" width="26" height="26" /></span>
+              <div><span class="contact__label">Email</span><a class="contact__value" href="mailto:as.iostech@gmail.com">as.iostech@gmail.com</a></div>
+            </li>
+            <li>
+              <span class="contact__ico icon-chip"><img src="assets/icons/github.svg" alt="" width="26" height="26" /></span>
+              <div><span class="contact__label">GitHub</span><a class="contact__value" href="https://github.com/ASTechCodes" target="_blank" rel="noopener">github.com/ASTechCodes</a></div>
+            </li>
+            <!-- <li>
+              <span class="contact__ico icon-chip"><img src="assets/icons/linkedin.svg" alt="" width="22" height="22" /></span>
+              <div><span class="contact__label">LinkedIn</span><span class="contact__value contact__value--muted">Coming soon</span></div>
+            </li> -->
+          </ul>
+
+          <!-- <a class="btn btn--primary btn--sm" href="mailto:astech.dev@gmail.com">
+            Email ASTech
+            <img class="btn__icon" src="assets/icons/arrow-1.svg" alt="" width="18" height="18" />
+          </a> -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================================================
+       12. FOOTER
+  ============================================================ -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <!-- <img src="assets/logo.svg" alt="ASTech" /> -->
+        <a class="nav__brand" href="#hero" aria-label="ASTech home">
+          <img src="assets/logo.svg" alt="AS Tech" />
+          <h6 class="section__title" style="font-size: 22px; font-family: 'Space Grotesk', 'Segoe UI', system-ui, sans-serif;">ASTech</h6>
+        </a>
+        <p>Independent mobile app studio building fast, private apps for Android, iOS and Flutter.</p>
+      </div>
+
+      <nav class="footer__links" aria-label="Footer">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#apps">Apps</a></li>
+          <li><a href="#process">Process</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer__links" aria-label="Legal">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="#track-treat">Privacy policy</a></li>
+          <!-- <li><a href="#terms">Terms &amp; conditions</a></li> -->
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer__social">
+        <h4>Connect</h4>
+        <div class="footer__icons">
+          <a href="https://github.com/ASTechCodes" target="_blank" rel="noopener" aria-label="ASTech on GitHub" class="icon-chip icon-chip--btn"><img src="assets/icons/github.svg" alt="" width="24" height="24" /></a>
+          <a href="mailto:as.iostech@gmail.com" aria-label="Email ASTech" class="icon-chip icon-chip--btn"><img src="assets/icons/mail.svg" alt="" width="24" height="24" /></a>
+          <!-- <a href="#contact" aria-label="LinkedIn (coming soon)" class="icon-chip icon-chip--btn"><img src="assets/icons/linkedin.svg" alt="" width="20" height="20" /></a> -->
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <p>&copy; <span id="year">2026</span> ASTech. All rights reserved.</p>
+      <p class="footer__made">Crafted with care · Android · iOS · Flutter</p>
+    </div>
+  </footer>
+
+  <!-- Back-to-top -->
+  <button class="to-top" id="toTop" aria-label="Back to top">
+    <img src="assets/icons/arrow-1.svg" alt="" width="20" height="20" />
+  </button>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
